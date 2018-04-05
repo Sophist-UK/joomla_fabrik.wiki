@@ -1,0 +1,1 @@
+Improves both the tooltip and validation error messages to include more detail of what needs to be unique.
