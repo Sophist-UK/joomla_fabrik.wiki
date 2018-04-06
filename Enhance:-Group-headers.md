@@ -1,3 +1,5 @@
+By: Sophist
+
 Adds an option to the List / Details / Layout tab to allow you to show the Group Name in a box across the top of all the headings for the columns in the group.
 
 e.g.
