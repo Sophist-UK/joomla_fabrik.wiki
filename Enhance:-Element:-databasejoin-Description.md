@@ -1,3 +1,5 @@
+By: Sophist
+
 Enhanced databasejoin description configuration functionality:
 
 1. Position caret at end of field by default
