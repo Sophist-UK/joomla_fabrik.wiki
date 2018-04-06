@@ -1,1 +1,0 @@
-Improved insert of fields into databasejoin description.
