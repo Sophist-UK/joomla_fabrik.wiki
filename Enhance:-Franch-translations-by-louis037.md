@@ -1,1 +1,1 @@
-Louis037 has contributed a significant number of French string translations.
+Louis037 has contributed a significant number of French string translations in 37 separate PRs - and these have all been merged here.
