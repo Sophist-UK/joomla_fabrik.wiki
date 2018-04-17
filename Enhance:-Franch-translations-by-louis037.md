@@ -1,0 +1,1 @@
+Louis037 has contributed a significant number of French string translations.
