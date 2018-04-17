@@ -9,5 +9,5 @@ Many of these changes have been authored by Sophist, however if you have authore
 
 The current list of contributors to this enhanced version of Fabrik are:
 
-Sophist
-louis037
+* [Sophist](http://fabrikar.com/forums/index.php?members/sophist.39074/)
+* [louis037](http://fabrikar.com/forums/index.php?members/louis037.50358/)
